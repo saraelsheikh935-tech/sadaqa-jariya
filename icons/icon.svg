@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0a2a20"/>
+      <stop offset="0.45" stop-color="#04140f"/>
+      <stop offset="1" stop-color="#03100c"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.24" r="0.66">
+      <stop offset="0" stop-color="#39a37c" stop-opacity="0.42"/>
+      <stop offset="1" stop-color="#39a37c" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="goldglow" cx="0.5" cy="0.42" r="0.34">
+      <stop offset="0" stop-color="#d9b45b" stop-opacity="0.20"/>
+      <stop offset="1" stop-color="#d9b45b" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff8e7"/>
+      <stop offset="0.55" stop-color="#f0d493"/>
+      <stop offset="1" stop-color="#d9b45b"/>
+    </linearGradient>
+    <pattern id="hatch" width="22" height="22" patternTransform="rotate(45)" patternUnits="userSpaceOnUse">
+      <rect width="22" height="22" fill="none"/>
+      <line x1="0" y1="0" x2="0" y2="22" stroke="#d9b45b" stroke-opacity="0.07" stroke-width="2"/>
+    </pattern>
+  </defs>
+  <rect width="512" height="512" fill="url(#bg)"/>
+  <rect width="512" height="512" fill="url(#hatch)"/>
+  <rect width="512" height="512" fill="url(#glow)"/>
+  <rect width="512" height="512" fill="url(#goldglow)"/>
+  <circle cx="256" cy="256" r="170" fill="#d9b45b" fill-opacity="0.05" stroke="#d9b45b" stroke-opacity="0.38" stroke-width="4"/>
+  <g transform="translate(88,88) scale(7)" fill="none" stroke="url(#gold)" stroke-width="1.8"
+     stroke-linecap="round" stroke-linejoin="round">
+    <path d="M24 6c6 6 9 11 9 17a9 9 0 1 1-18 0c0-6 3-11 9-17z"/>
+    <path d="M24 42V26"/>
+    <path d="M15 42h18"/>
+  </g>
+</svg>
